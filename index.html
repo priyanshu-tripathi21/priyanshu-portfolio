@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic Page Metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priyanshu Tripathi - Personal Portfolio</title>
+
+    <!-- Modern 2027 Typography: Space Grotesk, Plus Jakarta Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Linking External CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Decorative Ambient Aurora Background (Pure CSS) -->
+    <div class="aurora-bg" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+    </div>
+
+    <!-- ===================================================
+         Header Section with Floating Pill Navigation Bar
+         =================================================== -->
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <div class="nav-pill">
+                <a href="#home" class="logo">
+                    <span class="logo-mark">PT</span>
+                    <span class="logo-text">Priyanshu <strong>Tripathi</strong></span>
+                </a>
+
+                <nav class="navbar" aria-label="Primary Navigation">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#education">Education</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#contact" class="nav-cta">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Page Content -->
+    <main>
+
+        <!-- ===================================================
+             Hero / Introduction Section
+             =================================================== -->
+        <section id="home" class="hero">
+            <div class="hero-grid-pattern" aria-hidden="true"></div>
+
+            <div class="container hero-container">
+                <div class="hero-text">
+                    <div class="status-pill">
+                        <span class="status-dot"></span>
+                        <span>B.Tech &bull; 1st Semester &bull; Open to Learning</span>
+                    </div>
+
+                    <!-- Main Heading with Student's Name -->
+                    <h1>
+                        Hello, I'm<br>
+                        <span class="gradient-text">Priyanshu Tripathi</span>
+                    </h1>
+
+                    <p class="subtitle">Student | Aspiring Web Developer | Technology Enthusiast</p>
+
+                    <p class="hero-description">
+                        Crafting a strong foundation in <b>programming</b>,
+                        <i>modern web design</i>, and <u>creative problem-solving</u>.
+                        Driven by curiosity, sharp chess-inspired strategy, and a passion
+                        for turning ideas into clean digital experiences.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#about" class="btn btn-primary">
+                            <span>Explore My Profile</span>
+                            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a href="https://github.com/priyanshu-tripathi21" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
+                            <span>GitHub Profile</span>
+                            <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+                        </a>
+                    </div>
+
+                    <!-- Compact Quick-Stat Strip -->
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-value">05+</span>
+                            <span class="stat-label">Core Skills</span>
+                        </div>
+                        <div class="stat-divider" aria-hidden="true"></div>
+                        <div class="stat-item">
+                            <span class="stat-value">Sem 1</span>
+                            <span class="stat-label">B.Tech CSE</span>
+                        </div>
+                        <div class="stat-divider" aria-hidden="true"></div>
+                        <div class="stat-item">
+                            <span class="stat-value">Sec H</span>
+                            <span class="stat-label">RU-26-01611</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Creative Circular Profile Frame with Orbiting Glass Chips -->
+                <div class="hero-visual">
+                    <div class="avatar-stage">
+                        <div class="profile-glow" aria-hidden="true"></div>
+                        <div class="profile-ring">
+                            <div class="profile-inner-ring">
+                                <img src="myphoto.jpg" alt="Portrait photograph of Priyanshu Tripathi" class="profile-photo">
+                            </div>
+                        </div>
+
+                        <!-- Floating Glass Badges -->
+                        <div class="float-chip chip-top">
+                            <span class="chip-icon" aria-hidden="true">&#9823;</span>
+                            <span>Chess Strategist</span>
+                        </div>
+
+                        <div class="float-chip chip-bottom">
+                            <span class="chip-icon chip-code" aria-hidden="true">&lt;/&gt;</span>
+                            <span>Aspiring Dev</span>
+                        </div>
+
+                        <div class="float-chip chip-side">
+                            <span class="chip-dot"></span>
+                            <span class="mono">RU-26-01611</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================
+             Infinite Marquee Ribbon (Pure CSS)
+             =================================================== -->
+        <div class="marquee-strip" aria-label="Areas of focus">
+            <div class="marquee-track">
+                <span>HTML5</span><span class="spark">&#10022;</span>
+                <span>CSS3</span><span class="spark">&#10022;</span>
+                <span>JAVASCRIPT</span><span class="spark">&#10022;</span>
+                <span>PYTHON</span><span class="spark">&#10022;</span>
+                <span>PROBLEM SOLVING</span><span class="spark">&#10022;</span>
+                <span>CHESS STRATEGY</span><span class="spark">&#10022;</span>
+                <span>B.TECH 1ST SEM</span><span class="spark">&#10022;</span>
+                <span>ALWAYS LEARNING</span><span class="spark">&#10022;</span>
+                <!-- Duplicate items for seamless infinite loop -->
+                <span>HTML5</span><span class="spark">&#10022;</span>
+                <span>CSS3</span><span class="spark">&#10022;</span>
+                <span>JAVASCRIPT</span><span class="spark">&#10022;</span>
+                <span>PYTHON</span><span class="spark">&#10022;</span>
+                <span>PROBLEM SOLVING</span><span class="spark">&#10022;</span>
+                <span>CHESS STRATEGY</span><span class="spark">&#10022;</span>
+                <span>B.TECH 1ST SEM</span><span class="spark">&#10022;</span>
+                <span>ALWAYS LEARNING</span><span class="spark">&#10022;</span>
+            </div>
+        </div>
+
+        <!-- ===================================================
+             About Me Section (2027 Bento Grid Layout)
+             =================================================== -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="mono section-tag">01 / Get To Know Me</span>
+                    <h2>About Me</h2>
+                    <p class="section-lead">A curious student combining technology, logic, and continuous growth.</p>
+                </div>
+
+                <div class="bento-grid">
+                    <!-- Main Bio Card -->
+                    <article class="glass-card bento-bio">
+                        <span class="card-kicker mono">// MY STORY</span>
+                        <h3>Turning Curiosity Into Code</h3>
+                        <p>
+                            Hello! I am <b>Priyanshu Tripathi</b>, a dedicated <b>B.Tech (1st Semester)</b>
+                            student at <b>Rungta International Skills University, Bhilai</b>.
+                            I have a strong interest in <u>web development</u>, software programming,
+                            and emerging technologies. I believe that <i>consistent practice and curiosity</i>
+                            are the keys to becoming a skilled developer.
+                        </p>
+                        <p>
+                            Outside the classroom, I enjoy <i>playing chess</i> and
+                            <u>learning new things</u> &mdash; both sharpen my strategic thinking
+                            and calm problem-solving approach. Through my coursework and practicals,
+                            I am building a rock-solid foundation in <b>HTML</b>, <b>CSS</b>,
+                            <b>JavaScript</b>, and <b>Python</b>.
+                        </p>
+                    </article>
+
+                    <!-- Futuristic Digital Student ID Card -->
+                    <aside class="id-card bento-id">
+                        <div class="id-card-top">
+                            <span class="mono id-label">STUDENT PASS</span>
+                            <span class="id-live">ACTIVE</span>
+                        </div>
+
+                        <div class="id-card-body">
+                            <p class="id-name">Priyanshu Tripathi</p>
+                            <p class="id-role">B.Tech &bull; 1st Semester</p>
+                        </div>
+
+                        <div class="id-meta">
+                            <div>
+                                <span class="id-meta-label">ERP ID</span>
+                                <span class="id-meta-value mono">RU-26-01611</span>
+                            </div>
+                            <div>
+                                <span class="id-meta-label">SECTION</span>
+                                <span class="id-meta-value mono">SEC-H</span>
+                            </div>
+                        </div>
+
+                        <p class="id-campus">Rungta International Skills University, Bhilai</p>
+                    </aside>
+
+                    <!-- 4 Bento Highlight Tiles -->
+                    <div class="glass-card bento-tile">
+                        <span class="tile-emoji" aria-hidden="true">&#127891;</span>
+                        <span class="tile-label">Program</span>
+                        <span class="tile-value">B.Tech (1st Sem)</span>
+                    </div>
+
+                    <div class="glass-card bento-tile">
+                        <span class="tile-emoji" aria-hidden="true">&#128187;</span>
+                        <span class="tile-label">Focus Area</span>
+                        <span class="tile-value">Web Development</span>
+                    </div>
+
+                    <div class="glass-card bento-tile">
+                        <span class="tile-emoji" aria-hidden="true">&#9823;</span>
+                        <span class="tile-label">Interest</span>
+                        <span class="tile-value">Chess &amp; Strategy</span>
+                    </div>
+
+                    <div class="glass-card bento-tile">
+                        <span class="tile-emoji" aria-hidden="true">&#10024;</span>
+                        <span class="tile-label">Mindset</span>
+                        <span class="tile-value">Lifelong Learner</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================
+             Educational Qualifications Section (Ordered List)
+             =================================================== -->
+        <section id="education" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="mono section-tag">02 / Academic Journey</span>
+                    <h2>Educational Qualifications</h2>
+                    <p class="section-lead">Key milestones that shaped my path into computer science.</p>
+                </div>
+
+                <!-- Ordered List Displaying Three Qualifications as a Modern Timeline -->
+                <ol class="timeline-list">
+                    <li class="timeline-item glass-card">
+                        <div class="timeline-header">
+                            <h3>10th Standard</h3>
+                            <span class="year-pill mono">2024</span>
+                        </div>
+                        <p class="edu-subtitle">Guru Gobind Singh Public School (CBSE)</p>
+                        <p class="edu-details">
+                            Built a strong academic foundation in Mathematics, Science, and
+                            Computer Fundamentals.
+                        </p>
+                    </li>
+
+                    <li class="timeline-item glass-card">
+                        <div class="timeline-header">
+                            <h3>12th Standard</h3>
+                            <span class="year-pill mono">2026</span>
+                        </div>
+                        <p class="edu-subtitle">Leela Janki Public School (CBSE)</p>
+                        <p class="edu-details">
+                            Developed analytical thinking and logical reasoning skills that
+                            sparked my passion for software and technology.
+                        </p>
+                    </li>
+
+                    <li class="timeline-item glass-card timeline-active">
+                        <div class="timeline-header">
+                            <h3>Bachelor's Degree (Pursuing)</h3>
+                            <span class="year-pill year-pill-active mono">PURSUING</span>
+                        </div>
+                        <p class="edu-subtitle">B.Tech (1st Semester) &bull; Rungta International Skills University, Bhilai</p>
+                        <p class="edu-details">
+                            Currently studying in the School of Computer Science and Engineering
+                            (ERP: RU-26-01611, Section H) with hands-on practicals in web development and programming.
+                        </p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ===================================================
+             Skills Section (Balanced Bento Cards)
+             =================================================== -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="mono section-tag">03 / Tech Stack</span>
+                    <h2>My Skills</h2>
+                    <p class="section-lead">Tools, languages, and habits I'm actively sharpening every week.</p>
+                </div>
+
+                <div class="skills-bento">
+                    <!-- Skill Card 1: HTML -->
+                    <article class="glass-card skill-card skill-span-2">
+                        <div class="skill-top">
+                            <div class="skill-icon">&lt;/&gt;</div>
+                            <span class="skill-percent mono">90%</span>
+                        </div>
+                        <h3>HTML</h3>
+                        <p>Crafting clean, accessible, semantic web structure with HTML5.</p>
+                        <div class="skill-bar">
+                            <span class="skill-fill" style="--level: 90%;"></span>
+                        </div>
+                    </article>
+
+                    <!-- Skill Card 2: CSS -->
+                    <article class="glass-card skill-card skill-span-2">
+                        <div class="skill-top">
+                            <div class="skill-icon">#</div>
+                            <span class="skill-percent mono">85%</span>
+                        </div>
+                        <h3>CSS</h3>
+                        <p>Building responsive glassmorphism, gradients, grids, and smooth animations.</p>
+                        <div class="skill-bar">
+                            <span class="skill-fill" style="--level: 85%;"></span>
+                        </div>
+                    </article>
+
+                    <!-- Skill Card 3: JavaScript -->
+                    <article class="glass-card skill-card skill-span-2">
+                        <div class="skill-top">
+                            <div class="skill-icon">JS</div>
+                            <span class="skill-percent mono">72%</span>
+                        </div>
+                        <h3>JavaScript</h3>
+                        <p>Adding interactivity, DOM manipulation, and logical flows to web apps.</p>
+                        <div class="skill-bar">
+                            <span class="skill-fill" style="--level: 72%;"></span>
+                        </div>
+                    </article>
+
+                    <!-- Skill Card 4: Python -->
+                    <article class="glass-card skill-card skill-span-3 skill-featured">
+                        <div class="skill-top">
+                            <div class="skill-icon">Py</div>
+                            <span class="skill-percent mono">78%</span>
+                        </div>
+                        <h3>Python</h3>
+                        <p>Writing readable scripts, practicing core programming logic, and exploring automation fundamentals.</p>
+                        <div class="skill-bar">
+                            <span class="skill-fill" style="--level: 78%;"></span>
+                        </div>
+                    </article>
+
+                    <!-- Skill Card 5: Problem Solving -->
+                    <article class="glass-card skill-card skill-span-3 skill-featured">
+                        <div class="skill-top">
+                            <div class="skill-icon">PS</div>
+                            <span class="skill-percent mono">82%</span>
+                        </div>
+                        <h3>Problem Solving</h3>
+                        <p>Breaking complex problems into clear, step-by-step moves &mdash; inspired by both coding and chess strategy.</p>
+                        <div class="skill-bar">
+                            <span class="skill-fill" style="--level: 82%;"></span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================
+             Contact Section + Gradient CTA Card
+             =================================================== -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="mono section-tag">04 / Connect</span>
+                    <h2>Contact Me</h2>
+                    <p class="section-lead">Let's connect to learn, collaborate, or talk tech &amp; chess.</p>
+                </div>
+
+                <!-- Futuristic CTA Banner -->
+                <div class="cta-banner">
+                    <div class="cta-copy">
+                        <span class="mono cta-kicker">READY TO CONNECT</span>
+                        <h3>Have an idea or want to collaborate?</h3>
+                        <p>Reach out anytime via email or explore my code repositories on GitHub.</p>
+                    </div>
+                    <div class="cta-actions">
+                        <a href="mailto:priyanshuktripathi@gmail.com" class="btn btn-white">
+                            <span>Send an Email</span>
+                            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a href="https://github.com/priyanshu-tripathi21" target="_blank" rel="noopener noreferrer" class="btn btn-outline-white">
+                            <span>View GitHub</span>
+                            <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Info Cards -->
+                <div class="contact-grid">
+                    <div class="glass-card contact-card">
+                        <span class="contact-badge mono">EMAIL</span>
+                        <h3>Direct Inbox</h3>
+                        <p><a href="mailto:priyanshuktripathi@gmail.com">priyanshuktripathi@gmail.com</a></p>
+                    </div>
+
+                    <div class="glass-card contact-card">
+                        <span class="contact-badge mono">CAMPUS</span>
+                        <h3>University</h3>
+                        <p>Rungta International Skills University, Bhilai</p>
+                    </div>
+
+                    <div class="glass-card contact-card">
+                        <span class="contact-badge mono">GITHUB</span>
+                        <h3>Code Portfolio</h3>
+                        <p><a href="https://github.com/priyanshu-tripathi21" target="_blank" rel="noopener noreferrer">github.com/priyanshu-tripathi21</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===================================================
+         Footer Section
+         =================================================== -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 <b>Priyanshu Tripathi</b> &bull; ERP: RU-26-01611 &bull; Section H</p>
+            <p class="footer-note mono">Unit-1 Web Development Practical | RU-100-01-00002-V2</p>
+        </div>
+    </footer>
+
+</body>
+</html>
